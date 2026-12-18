@@ -1,0 +1,6 @@
+# dsh-artcraft-guard — installs the media-editing routing policy as a profile layer.
+# One row: the plugin package that adds the system-prompt rule and its status tool.
+- insert:
+    - id: artcraft-guard
+      name: "dsh-artcraft-guard"
+      config: {}

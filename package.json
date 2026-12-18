@@ -1,0 +1,45 @@
+{
+  "name": "dsh-artcraft-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH policy layer: make every media-editing task go through the ArtCraft MCP tools (wordcraft, photocraft, filmcraft, ...) instead of ad-hoc shell/Python fallbacks.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "artcraft",
+    "mcp"
+  ],
+  "license": "MIT",
+  "author": "Thomas Schweder",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tschweder/artcraft-mcp-guard.git"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.5"
+  }
+}
